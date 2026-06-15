@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Staging / temp (when copying from a working tree)
+_staging/
+*_staging/
+*-publish/
